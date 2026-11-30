@@ -1,131 +1,125 @@
 repo_name	number	title	autores
-sgl-project/sglang	53277	[CI] test_inkling2.py fails on main: 4-gpu-gb300 runner g++ rejects -march=armv9-a	39
-openclaw/openclaw	206773	[Feature]: Search the Control UI device inventory by name or ID	39
-openclaw/openclaw	204991	hooks: mapping templates drop mixed-case header references like {{headers.X-GitHub-Event}}	39
-openclaw/openclaw	205055	[Bug]: Live plugin side questions merge into the parent request on Chat Completions	39
-openclaw/openclaw	205556	[Bug]: Android realtime Talk closes immediately (0.5–1.0s) over wired Android Auto	39
-openclaw/openclaw	205882	[Bug]: Control UI sidebar silently drops a pinned agent main session (agent:main:main)	39
-vllm-project/vllm	70055	[Bug]: HiSparse completes a wasted host import after the request is aborted	35
-vllm-project/vllm	70296	[Bug]: Skipping prompt logprob rows can erase the decoded text of a scored Unicode token	35
-nwverse/persona	17339	fix(dsh): assistant memoryWrite() silently auto-approves relative write/edit paths and symlink/truncation escapes	34
-nwverse/persona	15373	Docs: re-anchor the checked-mail mirror feature citation	34
-nwverse/persona	15638	Unify Needs you counts across main chat and sidebar, separate user_check verification, and keep unescalated supervised errors with their supervisor	34
-nwverse/persona	15803	Support Hub-to-computer SSH in Machines → Add Computer	34
-nwverse/persona	15866	Web: stop assistant badge collection from updating forever	34
-nwverse/persona	16737	fix(pr-watch): stale activity sends `false` for completed GraphQL string cursors, blocking every busy PR	34
-nwverse/persona	16920	Extensions: storage is refused as retired after any settings change until the manager restarts	34
-elastic/elasticsearch	167498	[ML] ES|QL datafeeds: an outer LIMIT below 10000 silently caps every extraction chunk	28
-elastic/elasticsearch	167592	[CI] RoundToTests testFoldAnyNullIsNullWithoutFoldNull {TestCase=<long, 7 ints> null in 4} failing	28
-tenstorrent/tt-metal	67328	[tt-train] C++ RowParallelLinear with input_is_parallel=false gives tp times the gradient	27
-ClickHouse/ClickHouse	134305	Top-K is not pushed through aligned ARRAY JOIN with identical expressions	26
-ClickHouse/ClickHouse	134368	Catalog tables resolve an `Alias` table into a remote database although `show_remote_databases_in_system_tables = 0`	26
-ClickHouse/ClickHouse	134373	After a power loss, a MODIFY COLUMN mutation of a dropped column fails on every retry and blocks later mutations	26
+nwverse/persona	18417	Android: Animated GIF files render as static first frame in file preview	37
+nwverse/persona	18280	android: assist overlay clears replies and reverts to Sending when extension events page out the first user turn	37
+nwverse/persona	18891	Antigravity: support multiple accounts on one computer (launchers and usage)	37
+nwverse/persona	18720	fix(android): keep explicit generic parked waits external even with unmet prerequisites	37
+nwverse/persona	17339	fix(dsh): assistant memoryWrite() silently auto-approves relative write/edit paths and symlink/truncation escapes	37
+nwverse/persona	18555	Node: add the detached runner foundation for hot updates (PR-3)	37
+nwverse/persona	18315	feat(web): add declarative section grouping and adaptive in-page table of contents for long Settings pages	37
+nwverse/persona	17509	node: close terminal frameGate on teardown and guard rate-limit timers by generation	37
+nwverse/persona	17762	refactor(integrations): systemic architecture consolidation (projection, scoped client, orthogonal routing, ThreadBinding)	37
+nwverse/persona	18113	perf(assistant,android,web): bound Android /todos reads with closed_limit/304, avoid repeating /feed snapshots on continuation pages, and dedupe Web transcript pulls during slow loads	37
+openclaw/openclaw	209174	[Feature]: Make Realtime voice bridge audio format and frame size configurable	36
+openclaw/openclaw	208825	Give the iOS app and shared chat one neutral palette owner	36
+openclaw/openclaw	207752	[Bug]: gateway suspend stays busy for up to an hour while background worktree cleanup paces itself under host IO pressure	36
+openclaw/openclaw	207933	Issue on docs-retained-ownership-meaning?_affected-party-requests-demands-true-standing-must-be-absolute(no contact)	36
+elastic/elasticsearch	168075	Document that `counted_keyword` returns its values sorted in strict columnar index modes	28
+elastic/elasticsearch	168073	Preserve the order of `point` arrays in strict columnar index modes	28
+elastic/elasticsearch	167986	[CI] ByteLloydKMeansLocalTests testKMeansNeighbors failing	28
+R0Y00/Xbox2Windows	3209	runtime: prove the GPU writer for indirect compute launch records	25
+R0Y00/Xbox2Windows	3368	shader: lower v_cvt_f64_f32 in the direct compute path	25
+ClickHouse/ClickHouse	135194	Analyzer: the subcolumn reading of `ns.x` is discarded in a JOIN when its table happens to be named `ns` and the other table is aliased `ns`	25
+zephyrproject-rtos/zephyr	127534	[v3.7-branch] nxp_enet_qos on v3.7: net TX data buffers leak under concurrent traffic; fixed on main by two commits	24
+kirodotdev/KiroCrew	44404	AWS access: the confirm card can offer Allow once without showing the account and role	24
+kirodotdev/KiroCrew	44201	A picture whose path holds an unbalanced ( or ) is dropped although the composer wraps it in <...>	24
+kirodotdev/KiroCrew	44489	feat: serve refused callers\' secret:// MCP servers from a sandboxed private backend	24
+kirodotdev/KiroCrew	44524	Terminal panel: one-click Copy button in the top toolbar	24
+kirodotdev/KiroCrew	44675	sidebar: compute \'pins follow the status chips\' once and expose it on SidebarRows	24
+kirodotdev/KiroCrew	44791	slack: !channel config-write failures post the OSError text to the channel	24
 kirodotdev/KiroCrew	43605	Voice: Hindi and Arabic-script replies are not split at their sentence ends, so the first audio waits for the whole paragraph	24
 kirodotdev/KiroCrew	43610	An agent can switch off a user hook: ~/.kiro/hooks is writable in the sandbox while ~/.kiro/agents is sealed	24
-kirodotdev/KiroCrew	42375	Windows desktop: an update on quit never stops an adopted gateway that runs from the app\'s own bundle	24
-kirodotdev/KiroCrew	42410	kirocrew doctor\'s installer-residue check never looks in the per-runtime scratch folders that each kiro-cli gets as its TEMP	24
-kirodotdev/KiroCrew	42584	Windows: the deny floors do not read a `pwsh -c` or `powershell -Command` script, so a refused ssh, git push or credential mint passes inside it	24
-kirodotdev/KiroCrew	42684	sandbox-escape-ssh-self refuses ssh to a host a wildcard ProxyCommand block routes elsewhere	24
-kirodotdev/KiroCrew	42930	Follow-up to #42101: src/kiro_crew/docs/dashboard.md still says "single-use link"	24
-kirodotdev/KiroCrew	42996	Crew API: GET /v1/crew/bots does not see a Bot\'s turn that has no live session (hidden scheduled run, channel thread with no tab)	24
-kirodotdev/KiroCrew	43282	Dashboard: list what still needs inline script before dropping \'unsafe-inline\', starting with the sign-in page	24
-kirodotdev/KiroCrew	43351	feat(memory): merge the rows a member store is missing back from an older copy, keeping their provenance	24
-microsoft/vscode	350320	Agent Host nested chats created via `create_session` display wrong fallback model in UI (and lose explicit `model` on draft / turn replay)	24
-MetaMask/metamask-mobile	40480	Upgrade @metamask/wallet to version 22.0.0	23
-R0Y00/Xbox2Windows	3209	runtime: prove the GPU writer for indirect compute launch records	23
-R0Y00/Xbox2Windows	2610	startup-runtime: startup stalls ~120 s after #2395 (an unplaced memory SRV wraps a ~2.15 GiB allocation, VirtualQuery over it becomes slow)	23
-ROCm/rocm-systems	16764	rocprofiler-sdk: get_config_perf_counters() reads a temporary config instead of the global one	23
+kirodotdev/KiroCrew	43793	Governance mcp allow list refuses a tool whose name contains __ on an allowed server	24
+kirodotdev/KiroCrew	43865	Custom agents tab and Import / Export warnings name ~/.kiro/agents when KIRO_HOME moves the agents folder	24
+kirodotdev/KiroCrew	44243	Windows name grants refuse every command while a PowerShell 5.1 profile file exists, though the shell the backend spawns runs with -NoProfile	24
+microsoft/vscode	351226	PR comment widget title and buttons change after a few seconds	24
+microsoft/vscode	351256	I-beam cursor color changes to white in textbox of copilot chat	24
+BerriAI/litellm	55205	[Feature]: Add jamjet-guardrails as a built-in guardrail (in-process, no API key)	24
+BerriAI/litellm	55018	build(docker): since v1.111.0 the "slimming" layer copies the whole /app venv — image grows 420 MB → 675 MB (compressed)	24
+n8n-io/n8n	45631	Editor: Dragging a field nested under a key with spaces gives a broken field name	22
+n8n-io/n8n	45637	Compare Datasets: Fuzzy Compare misses a non-empty field added to input B	22
 yugabyte/yugabyte-db	39577	[DocDB] `TServerPathHandlersItest.TestSnapshotsEndpoint` fails on master: Expected: (rows.size()) >= (N), actual: N...	21
-yugabyte/yugabyte-db	39210	[ConnMgr] Odyssey spins on a readable client socket while a new backend starts	21
-yugabyte/yugabyte-db	39366	[YSQL] Debug assertion in AtEOXact_RelationCache at commit of concurrent CREATE OR REPLACE FUNCTION with Read Committed	21
-yugabyte/yugabyte-db	39469	[YSQL] Transaction priority bounds can end up lower > upper; code assuming lower <= upper misbehaves	21
-makecindy/cindy	12723	PR #12646 维护者确认：修改规则文档 docs/dev-rules/maker-core-and-agent-behavior.md	17
-makecindy/cindy	12893	维护者确认请求：PR #12731 插件基座 / 产品 UI / 规则文档改动需明确 Approve	17
-makecindy/cindy	13455	PR #13411 插件基座改动需维护者确认	17
-storytold/photocraft	17119	perf(gpu): a layer tile that changes during a frame costs about 5× more than the same tile uploaded in bulk	16
-l0ng-ai/openidea	5866	perf(java): go-to-declaration stalls on large projects — background usage and hierarchy work competes with jdtls	16
-l0ng-ai/openidea	6064	Java Spring Cloud多模块项目，其他软件修改代码后，通过openidea编译时经常提示 xxx包不存在，但实际上是正常的，其他软件可以正常启动该项目	16
-l0ng-ai/openidea	6267	Editor: Move Up / Move Down and Scroll that keep the caret\'s place on screen	16
-l0ng-ai/openidea	6363	Project view: Compare File with Editor	16
-Expensify/App	108100	Investigate workflow job failing on main: build (Debug, true)	16
-inclusionAI/Avernet	4516	Align community filter layouts and typography	15
-lance-format/lance	11481	perf: retire the legacy shared-UUID FTS build path	14
-lance-format/lance	11513	bug: a writer opened before manifest migration can publish a V1 manifest that fresh readers miss	14
-lance-format/lance	11536	bug: merge_insert and compaction raise PanicException after committing when another thread uses the dataset	14
-open-metadata/OpenMetadata	39029	ILikeRatio.fn docstring claims it computes \'null ratio\' instead of ILIKE ratio	14
-open-metadata/OpenMetadata	39044	Docstring Args list a \'column\' parameter that doesn\'t exist in the signature	14
-open-metadata/OpenMetadata	38827	SAS connector deletes custom property values set outside SAS	14
-mastra-ai/mastra	31760	[BUG] `recall` with `partIndex` + `charOffset` cannot read past ~4,000 tokens of a tool result, and reports the part as complete	14
-mastra-ai/mastra	31401	[BUG] Observational Memory runs twice when its processor is inside a processor workflow	14
-ROCm/aiter	8774	[Issue]: fused_moe MXFP8 (per_1x32) with the default gate_mode="separated": CK 2-stage module fails to build on gfx950	14
-stablyai/orca	50981	[Feature]: Pin the current prompt at the top of the chat while scrolled back	14
-stablyai/orca	51053	[Bug]: Codex "Hooks need review" menu that appears after tui-idle succeeds is missed; worker-start types into it	14
-stablyai/orca	49295	[Bug]: OMP reasoning renders as permanently expanded prose with no way to hide it	14
-stablyai/orca	49549	[Bug]: Orca Native Chat omits OMP subagent edits from the Changed files card	14
-stablyai/orca	49621	[Bug]: Windows: Orca\'s main process locks any *.asar file it stats (e.g. a path printed in the terminal)	14
-stablyai/orca	49788	[Bug]: Traditional Chinese mobile app: 224 strings for settings, home and MCP servers fall back to English	14
-stablyai/orca	50100	[Bug]: Selected Antigravity account flips back and agy launches fail with "The native Antigravity account changed" while other agy processes are running (macOS)	14
-stablyai/orca	50181	[Feature]: Keep newly added agent integrations off by default after updates	14
-stablyai/orca	50616	[Feature]: Native Deepgram STT provider & WebSocket streaming dictation	14
-stablyai/orca	50620	[Bug]: Gmail attachments stored directly in body.data disappear from reads and forwards	14
-stablyai/orca	50783	[Feature]: worker-start --model/--effort for mistral-vibe (vibe --model / --thinking)	14
-langgenius/dify	47224	Dynamic MCP HTTP headers are not resolved in Agent V2, but work in legacy Agent (v1.20.0)	14
-supabase/supabase	54097	OAuth token security audit query references columns that do not exist	14
-bytedance/deer-flow	8696	[bug] Custom-agent chats can reject a model switch or lose their selected reasoning effort	13
-omnigent-ai/omnigent	14951	Automation dialog: the agent picker\'s Models list can\'t be scrolled with the wheel or trackpad	13
-omnigent-ai/omnigent	14957	[Feature] Suggest a new session title with AI on demand	13
-omnigent-ai/omnigent	15084	Pi executor: Interrupt during a stalled prompt write is lost (`abort_requested` reset after `await`)	13
-unslothai/unsloth	19660	torch and pyarrow imports exit 139 in the Studio virtual environment on Linux	13
-unslothai/unsloth	19842	[Feature] Multi-User Central Hub with SSO, Mesh Compute Nodes, and Cross-Device Computer Use	13
-python/cpython	162671	Support selecting hypothesis tests by label	13
-pytorch/executorch	25767	[exir] operator.pow on a SymInt has no emitter target	13
-expo/expo	54405	[expo-location][android] ConcurrentModificationException in resumeLocationUpdates when a watch is removed as the app resumes	12
-Bike4Mind/bike4mind	8533	chore(media): remove /api/ai/music at its 2027-01-15 sunset	12
-Bike4Mind/bike4mind	8726	Webhook delivery: retryable failures are acknowledged without a retry	12
-kestra-io/kestra	23222	Add Turkish (tr) UI language	12
-kubernetes-sigs/kueue	19593	🧹 Strengthen DeviceClass selector test coverage in pkg/dra	12
-opengeos/RustGIS	3078	Use the AI Assistant from the phone app	11
-storytold/effectcraft	4205	Text tracking adds space after the last glyph, so right-aligned text shifts inwards	11
-cheaper-inference/OmniRoute	21284	[BUG] PUT /api/provider-models (contextWindowOverride) silently demotes the model from Imported to Custom (source: endpoint-override)	11
+ydb-platform/ydb	61336	Unordered full sync can hang after a group generation change	20
+l0ng-ai/openidea	6876	MDX: side-by-side preview with safe static mode and opt-in sandboxed JSX execution	17
+l0ng-ai/openidea	6795	Run Xcode schemes on the iOS Simulator	17
+vllm-project/vllm-omni	11351	[Proposal][Fish Speech] Promote KV-cache attention selection to typed stage configuration	17
+makecindy/cindy	13914	连接 Gmail 插件时 Google 授权页显示「此应用已被阻止」，无法完成授权	17
+makecindy/cindy	13989	伙伴主对话使用别人分享的供应商时，插件按会话解析不到这位伙伴（TARGET_UNAVAILABLE）	17
+makecindy/cindy	13794	PR #12980 维护者确认：桌面长任务导航导轨新增「跳到对话开头」入口	17
+makecindy/cindy	13820	bug: 手机端主 JS 线程频繁卡死：回前台全量重同步、插件列表整包在主线程解压、历史无变化重复提交	17
+makecindy/cindy	13839	飞书 `/ctr` 选择菜单消失后，对话仍卡在选择状态	17
+vllm-project/vllm-ascend	23678	[Test]: Monitor speculative acceptance for very large models using pruned variants	16
+stablyai/orca	52515	[Bug]: Windows Codex worker-start --terminal sends a HIGH "brief may not have been submitted" escalation while the worker is already working	16
+stablyai/orca	52542	[Bug]: Windows cold start blocks the main thread 29-37s before the window exists; ~1.4GB of first-access reads (1.4.282)	16
+stablyai/orca	52673	[Bug]: Overnight memory tidy-up launches multiple bots at once at 3 AM and gets stuck in a 256x evict loop	16
+stablyai/orca	52685	[Feature]: Launch straight into a specific local profile (CLI flag + per-profile desktop launchers on Linux)	16
+stablyai/orca	52877	Antigravity: /compact command no longer works after recent Orca update	16
+stablyai/orca	51053	[Bug]: Codex "Hooks need review" menu that appears after tui-idle succeeds is missed; worker-start types into it	16
+stablyai/orca	51901	[Bug]: Can\'t type text in bot item comments / question cards, only voice dictation works	16
+stablyai/orca	51915	[Bug] Worker preamble overrides the worker agent\'s own subagent config	16
+stablyai/orca	52017	[Feature]: Continue Jcode conversations between chat and terminal	16
+stablyai/orca	52287	[Feature]: Edit per-agent environment variables in name/value rows	16
+stablyai/orca	52355	[Bug]: Computer Use on macOS 27: "permissions" says Accessibility is granted, but every window read fails with permission_denied	16
+storytold/vectorcraft	10066	.ai save: an image colorized with a spot ink loses its ink in the editing data	15
+Expensify/App	108286	Perf: check cheap conditions before expensive ones in report, option list, and bulk action paths	15
+t8y2/dbx	15968	Plugin folder-handle API for project directories	15
+storytold/photocraft	18264	MISSING-FEATURE-FIND-REPLACE-TEXT-DONT-SHOW-AGAIN-SAVED	14
+storytold/photocraft	18291	BUG-STACK-MODE-NONE-ENABLED-WITHOUT-MODE	14
+storytold/photocraft	18329	MISSING-FEATURE-ART-HISTORY-BRUSH-MODE-LIST-BY-COLOUR-MODE	14
+storytold/photocraft	18356	MCP should return structured session and job results	14
+storytold/photocraft	17869	MISSING-FEATURE-INFO-PANEL-OPTIONS-STATUS-INFORMATION	14
+storytold/photocraft	18062	BUG-BACKGROUND-ERASER-FIND-EDGES-SAME-AS-CONTIGUOUS	14
+storytold/photocraft	17776	MISSING-FEATURE-RAW-DEFAULTS-SHARPEN-AMOUNT	14
+storytold/photocraft	17250	Closing a Smart Object and NOT saving it... saves it anyway	14
+storytold/photocraft	17327	BUG-FRAME-FROM-LAYERS-ENABLED-FOR-TYPE-SHAPE-GROUP	14
+storytold/photocraft	17404	BUG-SELECT-DATA-POINTS-ONE-LIST	14
+storytold/photocraft	17405	MISSING-FEATURE-SELECT-DATA-POINTS-SELECT-ALL-BUTTONS	14
+storytold/photocraft	17558	BUG-PENCIL-BITMAP-PAINTS-GREY-VALUES	14
+storytold/photocraft	17669	BUG-ERASER-SHIFT-CLICK-AFTER-TOOL-SWITCH-DRAWS-LINE	14
+bytedance/deer-flow	8789	[bug] Concurrent PostgreSQL workspace searches can return the same message twice	13
+ProjectLeonida/mandy	2584	Windows 11 + AMD RX 5700 XT (RDNA1, 8 GB): build OK, title aborts in early boot (0x80000003 / execute at 0x0)	13
+longbridge/nsh	3632	android: A tap on selectable text does not press the box around it (a Terminal cannot be focused)	12
+mastra-ai/mastra	31918	[BUG] opencode-go model calls fail with 400 MissingSessionID (x-opencode-session not sent)	12
+WordPress/gutenberg	87590	Visual revisions: back arrow and "Exit" are two different ways out of the revisions screen. Is that intended?	11
+WordPress/gutenberg	87591	Visual revisions: back arrow and "Exit" are two different ways out of the revisions screen. Is that intended?	11
+gke-labs/kube-agents	7504	worker-adapter: strip control characters from and clip a file name in an activity title	11
 openchamber/openchamber	7767	[Bug] macOS Window menu does not list open instance windows	11
-dotnet/maui	40701	[aw] No-Op Runs	11
-kubernetes/kubernetes	144489	Allow updating ImageVolume references on existing Pods, with changes applied on container recreation	11
-storytold/pdfcraft	8291	Split several files in one run (organize.split-multiple-files)	11
-WordPress/gutenberg	87415	Editor: "Copy contents" on the crash screen copies an empty string	11
-WordPress/gutenberg	87502	[Block] Query Loop: Enhanced pagination breaks block style variations below the query block on the last page with fewer posts	11
-Comfy-Org/ComfyUI_frontend	24257	Vue nodes call onMouseDown when the canvas disallows interaction	11
-aurora-silicon/linux	3118	drm/asahi: G14 GPU on firmware 27.2 is capped at 444 MHz; the full range stalls the firmware	11
-egoist/mygo	2375	RFC: a low-level video API on the system\'s decoders	10
-The-PR-Agent/pr-agent	5170	Flaky test: test_comment_history_shares_deadline_across_pages fails on slow Python 3.14 runners	10
-gke-labs/kube-agents	7504	worker-adapter: strip control characters from and clip a file name in an activity title	10
-gke-labs/kube-agents	7245	bench: session-cluster-question-wake-answers-once can\'t see a wake loop that stops at the depth bound without a refusal	10
-gke-labs/kube-agents	7259	bench: inject_transport comment and activity_entries docstring for call_id	10
-gke-labs/kube-agents	7287	🎲 flaky check: Python Unit Tests: test_worker_transcript.TestLongSimpleCommandIsWithheld	10
-Aurora-Viewer/Aurora-Viewer	4988	Music stopped working	10
-shopware/shopware	23412	Experience Studio: define a permission concept	10
-MakazhanAlpamys/Soup	3356	Make the native MLX slow-reader test independent of runner timing	10
-flutter/flutter	197498	[iOS 26][WeChat WKWebView] CanvasKit: first frame paints all content, next repaint drops entire body subtree (layout correct, y-offset jumps to bogus value); normal in Safari, Android OK, skwasm also affected	10
-kvcache-ai/Mooncake	5848	[RFC]: [Store] Event-driven background memory eviction with EvictionCoordinator	10
-agentic-os-org/ANOLISA	10694	bug(sight): GET /api/preferences?llm=true negative-caches degraded llm_enabled: false responses for 10 minutes	10
-volcengine/OpenViking	8455	[Bug]: SDK Session.batch_add_messages cannot forward batch options	9
-OrchestratorInc/agent-orchestrator	9150	AI model error. It is primarily a Windows executable permission/security-policy issue.	9
+openchamber/openchamber	7829	[Bug] /health blocks the whole server for ~5 s on Linux: process.report.getReport() is uncached on the OpenCode resolution path	11
+openobserve/openobserve	17381	Alerts > Temporary alerts & external alert sources: temporary alerts silently become permanent, duplicate webhooks page twice, and 7 more	11
+openobserve/openobserve	17349	Incidents: bind the declare Idempotency-Key to the caller and request body, and expire it	11
+TensorBlock/awesome-mcp-servers	7392	Add MCP server: z99wE/soloknuckle	10
+TensorBlock/awesome-mcp-servers	7305	Claim MCP profile: Fig (fig-mcp)	10
+meshery/meshery	24708	[Server] Component namespace scope (Metadata.IsNamespaced) is ignored across K8s import, hydration, deploy/dry-run, and causes nil-map panic on metadata-less manifests	10
+Aurora-Viewer/Aurora-Viewer	5387	Render: a pipeline set still compiling for the lost device panics in wgpu once the recovery opens the new pipeline cache	10
+Aurora-Viewer/Aurora-Viewer	5170	Crash: native exception 0xC0000005 in nvoglv64+0x121767e	10
+Aurora-Viewer/Aurora-Viewer	5184	"Fully Rendered Avatars" incorrectly counted	10
+Aurora-Viewer/Aurora-Viewer	5220	Settings changing back all the time	10
+facebookresearch/atlas-lean	13161	[Claim] Undergraduate and graduate group theory curriculum	10
+facebookresearch/atlas-lean	12049	[Page] Height chocolate-bar Grundy pages describe the formal clamp as a geometric cut	10
+facebookresearch/atlas-lean	11486	[Page] Permutation-polynomial lemma calls the finite-field formula equivalent to the integer identity	10
+storytold/pdfcraft	8837	Additional Border Shapes and Frame Styles for Text Blocks	10
+storytold/pdfcraft	8723	JavaScript: locale-aware formatting (`Intl`, `toLocaleString`) (needs decision)	10
+frappe/erpnext	70110	Create Blanket Order from Quotation, with the same linkage as Sales Order	10
+frappe/erpnext	70057	Stock Balance reads Stock Reconciliation Items one query per row	10
+anomalyco/opencode	67220	browse 0.1.5: stale/unknown snapshot ref returns \'undefined is not a function (...yield*ke.error...)\' instead of real error	10
+anomalyco/opencode	67050	read/edit rules and managed file policies are skipped by the shell, MCP/plugin tools and --file	10
+opengeos/RustGIS	3245	[Bug]: Labels composed around a translation are still read backwards in right-to-left languages	10
+sis-inf/ChuspaSocial	1378	test(behat): crear escenario E2E de marketplace de libros	9
+mvschwarz/openrig	4127	0.7.23: after a rebuild handover, `rig ask --wake <seat>@<rig>@2` times out, and occupant_tenures.native_session_id_at_boot is null	9
+neomjs/neo	22635	theme-base: bind list/onAir\'s 23 theme variables to roles	9
+neomjs/neo	22484	Every engine package makes its theme-base move	9
 tangency-labs/solidcore	3444	Boolean: extruding a ring down onto a body with a spline-swept circle fails in topology_intersector relate ("another entity is already related to the other one")	9
-matrixorigin/matrixone	33316	[Bug]: COPY ALTER ADD COLUMN FIRST makes MASTER-indexed rows invisible	9
-matrixorigin/matrixone	33354	[Bug]: COPY ADD NOT NULL without DEFAULT synthesizes invalid VARBINARY/YEAR/UUID/TIMESTAMP backfills	9
-matrixorigin/matrixone	33356	[Bug]: COPY ALTER cannot replay tables with RTREE/spatial indexes	9
-anomalyco/opencode	66337	WebUI: renders chat text noticeably bolder than Desktop	9
-anomalyco/opencode	66426	pty: helper missing on aarch64 Android, every shell command falls back (2,000 warnings in one log)	9
-anomalyco/opencode	66693	agent: repeated identical tool calls run indefinitely with no doom_loop detection (v2.4.2)	9
-meshery/meshery	24427	[Server] Fix infinite recursion, slice-bounds panic, and nil-pointer dereferences in alias relationship resolution	9
-milvus-io/milvus	55955	[Bug]: Refused RESTful requests leave different access log and authorization report content than gRPC	8
-milvus-io/milvus	56114	[Enhancement]: Parse filter expressions with a galop-generated parser (about 3x faster)	8
-storytold/filmcraft	5259	There\'s less options to edit subtitles than the other one	8
-monarch-initiative/dismech	18907	Curate SETD2-related neurodevelopmental disorder without or with macrocephaly/overgrowth (MONDO:0800477)	8
-monarch-initiative/dismech	19038	Curate tuberculous peritonitis (MONDO:0006000)	8
-neomjs/neo	22170	Support ?search query parity and per-windowId pathname routing in core	8
-neomjs/neo	22283	Desktop and nine other packages paint 22 bare colour literals	8
-JuliaLang/julia	65305	Cached generated functions crash or hang on `edges` in the format inference records (`jl_code_for_staged`)	8
-QwenLM/qwen-code	18392	Release Failed for v0.28.6 on 2026-11-26	8
-QwenLM/qwen-code	18430	test(managed-agent): add a native minimal example with Dockerized Session verification	8
-multica-ai/multica	11627	[Bug]: Chat output only renders after pressing Stop/Pause, even though the task already completed	8
-multica-ai/multica	11674	Team sidebar Squads count shows all squads, but the page opens on My squads	8
+CherryHQ/cherry-studio	25975	[Bug]: Remote model selection skips desktop Local Agents	8
+CherryHQ/cherry-studio	25795	[Task]: 收敛 Agent 执行归属、数据访问与 configuration 类型边界	8
+foundry-rs/foundry	18841	bug: flaky tests workflow failed	8
+ROCm/ATOM	3958	[Perf] MiniMax-M3.1 PD: FlyDSL kernels JIT-compile in memory on first use of each config per process, which stalls TTFT; precompile them at warmup	8
+SatyamPandey-07/WorkSphere	11001	feat(locks): add fencing-token monotonicity and TTL lease renewal in SeatSyncCoordinator and RedlockManager	8
+SatyamPandey-07/WorkSphere	11007	docs(flutter): document Flutter NomadDeskPass offline QR caching and null-safe address fallback	8
+SatyamPandey-07/WorkSphere	11088	feat(flutter): add biometric fallback PIN prompt label in sensitive_action_guard	8
+macro-inc/macro	12411	Mobile calendar week view only swipes between weeks on the header	8
+servo/servo	50297	Publish a prebuilt Servo library with each release	8
+Project-N-E-K-O/N.E.K.O	4279	小重构：整理聊天输入框 UI	8
+Project-N-E-K-O/N.E.K.O	4269	bug(react-neko-chat): 聊天面板偶发文字消失——气泡只剩作者/时间，或文字闪现后消失	8
+QwenLM/qwen-code	18575	Desktop (Windows): machine-scope (HKLM) pinning for the CLI runtime directory in managed deployments	8
+QwenLM/qwen-code	18578	feat(managed-agent): support host-scoped actions in external Files turns	8
+QwenLM/qwen-code	18588	Release Failed for v0.29.0-preview.0 on 2026-11-28	8
+postmark-town/postmark	5056	Places in the World\'s Telling list are buttons with no name	8
