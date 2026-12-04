@@ -1,7 +1,7 @@
-generado_utc: 2026-12-03T05:28:55Z
-evento_mas_reciente_en_dataset: 2026-12-03 04:59:59
-evento_mas_reciente_global: 2026-12-03 04:59:59
-filas_salud_repos: 223
-filas_issues_frescas: 111
-clickhouse_servidor: play-eu-v2 26.12.1.396 2026-12-03 05:28:55
-workflow_run: https://github.com/pma1999/oss-gharchive-scan/actions/runs/47042865265
+generado_utc: 2026-12-04T06:14:54Z
+evento_mas_reciente_en_dataset: 2026-12-04 05:59:55
+evento_mas_reciente_global: 2026-12-04 05:59:55
+filas_salud_repos: 229
+filas_issues_frescas: 125
+clickhouse_servidor: play-eu-v2 26.12.1.396 2026-12-04 06:14:54
+workflow_run: https://github.com/pma1999/oss-gharchive-scan/actions/runs/47279816690

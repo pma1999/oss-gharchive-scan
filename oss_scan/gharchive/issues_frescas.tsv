@@ -1,112 +1,126 @@
 repo_name	number	title	autores
-nwverse/persona	21372	Deliverables route breaks the central route list guard on main	39
-nwverse/persona	18720	fix(android): keep explicit generic parked waits external even with unmet prerequisites	39
-nwverse/persona	18891	Antigravity: support multiple accounts on one computer (launchers and usage)	39
-nwverse/persona	19174	feat(outbound): unify sender selection across inbox, handoff, task draft, and composer routes	39
-nwverse/persona	19481	node: TestAgyInboxAdversarialLifecycleAndMajorInvariants/GO-MAJOR-1 fails on Linux: its two workers share a 10 ms start-time identity	39
-nwverse/persona	19519	fix(botcard,assistant,lark): eliminate dead Overflow URL buttons in Feishu Card 2.0 and add direct to-do link on decision cards	39
-nwverse/persona	21043	test(upgrade): harden upgrade test coverage and speed up wire-schema / DB test runs	39
-nwverse/persona	21262	Web model panel: let people group models that their gateway names its own way	39
-nwverse/persona	20392	bug(hubedge): Slot.Switch returns nil on edge pipe failure/EOF, unconfirmed() swallows errUpdateRecovery, fromActive skips Prev validation, and spawn closes fromSlotR early	39
-nwverse/persona	20416	site: HEAD /dl/* ignores HTTP conditional request headers (If-None-Match, If-Modified-Since, If-Match, If-Unmodified-Since)	39
-nwverse/persona	20478	scripts/release: replace Python 3.11-only hashlib.file_digest in promote_hub_release and manager_target	39
-nwverse/persona	20698	fix(android): calibrate BriefDark and BoardDark neutral surfaces, text, and dividers to DESIGN.md graphite	39
-nwverse/persona	20810	Prevent stale execution pool catalog reads from overwriting newer cached writes	39
-nwverse/persona	20832	manager_target.py leaks broken staging directories on stage failure and temp files in refresh_plan	39
-sgl-project/sglang	54260	[Bug] sglang generate --config rejects a model_path supplied only in the config	37
+nwverse/persona	22158	fix(web): show Antigravity local subscription quota in ModelPanel and keep multi-instance AGY companion catalog host	40
+nwverse/persona	22050	TestCodexAppNativeQueueFailurePreservesCreatedSession needs a codex on the host (#21035)	40
+nwverse/persona	21372	Deliverables route breaks the central route list guard on main	40
+nwverse/persona	21572	[RFC] Add session_panel and assistant_panel UI placements for extension side panels	40
+nwverse/persona	21875	web: improve QuestionCard "Leave to computer" placement and multi-question pager clarity	40
+nwverse/persona	19481	node: TestAgyInboxAdversarialLifecycleAndMajorInvariants/GO-MAJOR-1 fails on Linux: its two workers share a 10 ms start-time identity	40
+nwverse/persona	20832	manager_target.py leaks broken staging directories on stage failure and temp files in refresh_plan	40
+nwverse/persona	21043	test(upgrade): harden upgrade test coverage and speed up wire-schema / DB test runs	40
+nwverse/persona	21262	Web model panel: let people group models that their gateway names its own way	40
+nwverse/persona	19519	fix(botcard,assistant,lark): eliminate dead Overflow URL buttons in Feishu Card 2.0 and add direct to-do link on decision cards	40
+nwverse/persona	20392	bug(hubedge): Slot.Switch returns nil on edge pipe failure/EOF, unconfirmed() swallows errUpdateRecovery, fromActive skips Prev validation, and spawn closes fromSlotR early	40
+nwverse/persona	20416	site: HEAD /dl/* ignores HTTP conditional request headers (If-None-Match, If-Modified-Since, If-Match, If-Unmodified-Since)	40
+nwverse/persona	20478	scripts/release: replace Python 3.11-only hashlib.file_digest in promote_hub_release and manager_target	40
+nwverse/persona	20698	fix(android): calibrate BriefDark and BoardDark neutral surfaces, text, and dividers to DESIGN.md graphite	40
+nwverse/persona	20810	Prevent stale execution pool catalog reads from overwriting newer cached writes	40
+tangency-labs/solidcraft	25844	Fillet and Chamfer inconsistent	39
+tangency-labs/solidcraft	25862	inspect.machinability: a groove narrower than every shop cutter passes as machinable	39
+tangency-labs/solidcraft	25014	Shell: a spline-outline extrusion with drafted sides can\'t be hollowed ("SMLib\'s result is not a closed solid"), even with nothing else on it	39
+tangency-labs/solidcraft	25397	Assemblies: add component.warm_caches (recursive bottom-up parallel cache warming) and post-open prompt	39
+tangency-labs/solidcraft	25668	Creating a form and cancelling will still leave the form in the viewport	39
+elastic/kibana	309280	[Security Solution][Investigations] Check remaining flat _source readers on logsdb_columnar	37
+openclaw/openclaw	211692	[Bug]: Interrupted managed llama.cpp download leaves a .partial file that is never cleaned up or resumed	36
 openclaw/openclaw	211191	Chat stops following a streaming reply after scrolling back to just above the end	36
-openclaw/openclaw	209174	[Feature]: Make Realtime voice bridge audio format and frame size configurable	36
-openclaw/openclaw	209610	logging.level hot reload only reaches the main logger instance; spawned module copies (gateway/scheduler sqlite-wal ticks) keep the startup level	36
+openclaw/openclaw	211350	[Bug]: Corrupt completion outcome aborts the pending input repair pass	36
+openclaw/openclaw	211529	github_publish fails on Git < 2.42: attribute check runs `git var GIT_ATTR_GLOBAL` and the failure is reported as workspace_changed	36
 openclaw/openclaw	210711	[Feature]: Support socket mode for Microsoft Teams integration	36
 openclaw/openclaw	210915	Telegram reports timeout after plugin replacement has already applied; model auth error obscures outcome	36
-elastic/elasticsearch	168075	Document that `counted_keyword` returns its values sorted in strict columnar index modes	29
-elastic/elasticsearch	168073	Preserve the order of `point` arrays in strict columnar index modes	29
-elastic/elasticsearch	168288	[CI] TopTests testGroupingAggregate {TestCase=<long unicode TEXTs>, <positive int>, asc, <long unicode KEYWORDs>} failing	29
-tenstorrent/tt-metal	67809	GroupNorm: Have The Reader Fill ex_global On Every Core So The Metal 2.0 Port Runs On Quasar	27
-tenstorrent/tt-metal	67829	[LLK][Perf Infra] Align perf_sfpu_reduce BH<->QSR perf sweep (about 43 variants)	27
+elastic/elasticsearch	168561	[Downsampling] Reduce memory allocated when flushing downsample target segments	31
+elastic/elasticsearch	168288	[CI] TopTests testGroupingAggregate {TestCase=<long unicode TEXTs>, <positive int>, asc, <long unicode KEYWORDs>} failing	31
+tenstorrent/tt-metal	68262	[CI Failure] (Runtime) Unit Tests - runtime_core [bh_p150b_civ2]: unit_tests_context segfaults closing a unit mesh opened from a MetalEnv	27
 tenstorrent/tt-metal	68132	Update codeowners	27
 CGandGameEngineLearner/goldbach-proofs	7554	Answer proposal for L-erdos-p593 (complete classification)	26
 CGandGameEngineLearner/goldbach-proofs	7556	Answer proposal for L-erdos-p173 (all but at most one triangle)	26
 CGandGameEngineLearner/goldbach-proofs	7579	Answer proposal for L-erdos-p408 (first two questions)	26
+CGandGameEngineLearner/goldbach-proofs	7809	Answer proposal for L-erdos-p614	26
+CGandGameEngineLearner/goldbach-proofs	7859	Answer proposal for L-erdos-p177	26
 CGandGameEngineLearner/goldbach-proofs	7492	Answer proposal for L-erdos-p514	26
+kirodotdev/KiroCrew	46928	Crew API: list and post comments on an artifact (GET and POST /v1/crew/artifacts/{artifact_id}/comments)	25
 kirodotdev/KiroCrew	46318	Remote Crew: add a switch to hide the Shared with me section	25
 kirodotdev/KiroCrew	46389	Flaky: Coverage Gate reads numpy_blas_pool.py at 76.9% or 84.6% depending on test order	25
-kirodotdev/KiroCrew	45025	Flaky: caplog checks in test_subagent_mcp_report_visibility.py fail after the ttl-anchor tests on one worker	25
+kirodotdev/KiroCrew	46611	feat: memory_recall words mode lists the closest rows when no row holds every word	25
+kirodotdev/KiroCrew	46665	Let a turn declare blocked / done / working (and resume-safe) on the slot, so apps stop guessing from reply text	25
 kirodotdev/KiroCrew	46128	A control operator glued before an assignment also hides an absolute-glob ssh/git/tar path from the self floors	25
 kirodotdev/KiroCrew	46161	MCP sharing: declaration watch restarts gatewayd every ~45s because _launch_digest hashes volatile AIM_CREDS_AGENT_INJECTION	25
 kirodotdev/KiroCrew	46248	Several dashboard routes take minutes to answer on a busy Linux host	25
-microsoft/vscode	351226	PR comment widget title and buttons change after a few seconds	25
-microsoft/vscode	351256	I-beam cursor color changes to white in textbox of copilot chat	25
+microsoft/vscode	351915	351914#@212@2@2@2	25
+microsoft/vscode	351783	After switching model and reloading the window, the picker shows Claude Opus 5.5, but the next request is still routed via "Copilot Fusion" (gpt-6-luna)	25
 microsoft/vscode	351530	Hooks list shows a required plugin\'s hooks as "Won\'t run" in Copilot sessions with hooks off, but they run	25
-BerriAI/litellm	55895	Two accounts with the same proxy_admin role see different Create Key pages - one is forced to pick a team, the other is not	24
-BerriAI/litellm	55205	[Feature]: Add jamjet-guardrails as a built-in guardrail (in-process, no API key)	24
 ClickHouse/ClickHouse	136589	`clickhouse-client` passes server blocks to the format unchecked: SIGSEGV	24
 ClickHouse/ClickHouse	136696	Native ORC writer needs up to 3.3× the memory of the previous writer for string columns: partitioned `INSERT ... FORMAT ORC` fails under memory limits	24
-ydb-platform/ydb	61336	Unordered full sync can hang after a group generation change	22
-yugabyte/yugabyte-db	40080	[Build] yb-required passes before the DB build when a PR also changes a path exempt from it	21
-yugabyte/yugabyte-db	40049	[YSQL] gv$ cluster-wide views read remote node output under the node\'s DateStyle/encoding, not the caller session: wrong timestamps and dropped rows	21
-makecindy/cindy	14305	Pi 引擎走自定义 openai-chat 供应商调用 DeepSeek 时因混用 strict 与 non-strict 工具报 400	17
-makecindy/cindy	14387	Google Stitch 远程 MCP App 内嵌预览卡片因 MCP_APP_INVALID_CSP_DOMAIN 加载失败	17
-makecindy/cindy	14742	钉钉渠道回复不渲染 Markdown，表格显示成一排原始竖线，希望支持按渠道选择消息格式	17
-makecindy/cindy	14916	支持在侧边栏更醒目地高亮正在运行的对话，并开放自定义主题区分当前选中与后台运行态	17
-makecindy/cindy	14989	手动更新 ACP 引擎插件时未提示或保护运行中任务，直接停止子进程并报 acp-agent-exited	17
-stablyai/orca	53510	[Feature]: Compact View for Windows Desktop App	17
-stablyai/orca	53591	A question taken by a chat-mode worker that coordinates its own children is marked "coordinator stopped without answering" at once	17
-stablyai/orca	53778	[Feature]: One split board for any live session: bots, workspaces and paired hosts side by side	17
-stablyai/orca	54216	[Bug]: "Resume in New Tab" on a native chat in Agent Session History ignores the active workspace and jumps back to the original workspace	17
-stablyai/orca	54547	[Bug]: Switching to a theme plugin without terminal themes keeps the previous plugin\'s terminal colors	17
-stablyai/orca	54987	[Bug]: chrome.action calls reject tabId: null	17
-stablyai/orca	55015	[Bug]: Update check fails on slow links: ~3 MB releases.atom fetched with 5s hard timeout and no retry	17
-stablyai/orca	55101	[Feature]: Automations that run a plain command/script, without launching an agent	17
-Expensify/App	108357	Android - Chat - Whole screen redraws every frame while the phone lies still, doubling battery drain	16
+BerriAI/litellm	55895	Two accounts with the same proxy_admin role see different Create Key pages - one is forced to pick a team, the other is not	24
+yugabyte/yugabyte-db	40080	[Build] yb-required passes before the DB build when a PR also changes a path exempt from it	22
+yugabyte/yugabyte-db	40049	[YSQL] gv$ cluster-wide views read remote node output under the node\'s DateStyle/encoding, not the caller session: wrong timestamps and dropped rows	22
+makecindy/cindy	14387	Google Stitch 远程 MCP App 内嵌预览卡片因 MCP_APP_INVALID_CSP_DOMAIN 加载失败	19
+makecindy/cindy	14742	钉钉渠道回复不渲染 Markdown，表格显示成一排原始竖线，希望支持按渠道选择消息格式	19
+makecindy/cindy	14916	支持在侧边栏更醒目地高亮正在运行的对话，并开放自定义主题区分当前选中与后台运行态	19
+makecindy/cindy	14989	手动更新 ACP 引擎插件时未提示或保护运行中任务，直接停止子进程并报 acp-agent-exited	19
+stablyai/orca	56297	[Bug]: Sidebar agent rows: title and model chip still both truncate to a few characters at narrow widths	18
+stablyai/orca	55533	[Bug]: Calendar reminders can stay missing after a failed schedule refresh	18
+stablyai/orca	55650	[Bug]: GitLab job logs show section markers and timestamps	18
+stablyai/orca	55714	[Bug]: Jira issue link with a trailing slash is not recognized	18
+stablyai/orca	55837	[Bug]: Sending one reply closes another open reply form and loses its text	18
+stablyai/orca	55994	[Bug]: Nested plugin installs hit the Git download cap due to unrelated files	18
+stablyai/orca	53778	[Feature]: One split board for any live session: bots, workspaces and paired hosts side by side	18
+stablyai/orca	54216	[Bug]: "Resume in New Tab" on a native chat in Agent Session History ignores the active workspace and jumps back to the original workspace	18
+stablyai/orca	54547	[Bug]: Switching to a theme plugin without terminal themes keeps the previous plugin\'s terminal colors	18
+stablyai/orca	54987	[Bug]: chrome.action calls reject tabId: null	18
+stablyai/orca	55015	[Bug]: Update check fails on slow links: ~3 MB releases.atom fetched with 5s hard timeout and no retry	18
+stablyai/orca	55101	[Feature]: Automations that run a plain command/script, without launching an agent	18
 Expensify/App	108631	Game not available	16
-morluto/rea	15618	[Bug] ar inventory drops every member of an MSVC static library because lib.exe records absolute object paths	16
-home-assistant/home-assistant.io	51429	Feedback	15
-elie222/rakazo	7287	Keep bot-to-bot answers out of the user\'s chat once the requesting bot has them	15
-elie222/rakazo	7322	[Feature]: Nightly memory review that curates MEMORY.md from the day\'s threads and routine runs	15
 NVIDIA-NeMo/Gym	7207	An image built for the local Docker daemon is built for linux/amd64 on an arm64 host	15
-NVIDIA-NeMo/Gym	6969	Eval scripts that join stderr into stdout can corrupt test IDs	15
 NVIDIA-NeMo/Gym	7102	After a dataset file changes, the next run stops on the metrics file written beside it	15
+morluto/rea	16482	[Bug] IDA 9.5 headless: decompiling a function rewrites its stack frame, so later assembly differs and verify:ida parity fails	15
+morluto/rea	15618	[Bug] ar inventory drops every member of an MSVC static library because lib.exe records absolute object paths	15
+meshery/meshery	24954	[Server] Bound auto-registration worker pool, drain queue on shutdown, and harden K8s FSM lifecycle	14
+home-assistant/home-assistant.io	51429	Feedback	14
+facebookresearch/atlas-lean	18037	[Target] The comprehensive axiom, neighbours and infinitesimal spaces	14
+facebookresearch/atlas-lean	17611	[Page] Nash equilibria of the activity-network distancing game: Theorem 2 needs no maximality	14
+facebookresearch/atlas-lean	15146	[Page] The unit disk is invariant: the title drops the theorem\'s conditions	14
+facebookresearch/atlas-lean	15710	Follow up on provenance wording and kernel-map coverage after #11296	14
+facebookresearch/atlas-lean	16008	[Target] Ends of locally compact spaces and their realisation by trees	14
 ggml-org/llama.cpp	33499	[Vulkan] inkling2_loop multi-GPU layer split: 25 GB compute buffer allocated on first device, OOM fallback, weights pile onto one GPU	13
-facebookresearch/atlas-lean	15146	[Page] The unit disk is invariant: the title drops the theorem\'s conditions	13
-facebookresearch/atlas-lean	15710	Follow up on provenance wording and kernel-map coverage after #11296	13
-facebookresearch/atlas-lean	16008	[Target] Ends of locally compact spaces and their realisation by trees	13
-linuxfoundation/lfx-self-serve	6437	Indexer: accept publisher API audiences for audit actor evidence without widening publisher auth	13
-storytold/photocraft	18264	MISSING-FEATURE-FIND-REPLACE-TEXT-DONT-SHOW-AGAIN-SAVED	12
-storytold/photocraft	18291	BUG-STACK-MODE-NONE-ENABLED-WITHOUT-MODE	12
-storytold/photocraft	18329	MISSING-FEATURE-ART-HISTORY-BRUSH-MODE-LIST-BY-COLOUR-MODE	12
-storytold/photocraft	18356	MCP should return structured session and job results	12
+open-metadata/OpenMetadata	39721	Bulk CSV import of a service export fails on spreadsheet-edited files and is slow on large ones	13
+kubernetes-sigs/kueue	20174	🧹 Test when the Helm image-tag warning is absent	13
+storytold/photocraft	20031	Dialog docs still say Tab visits only text and number fields	12
+storytold/photocraft	20032	A locked Frame inside a locked group leaves the image stuck without a transform	12
+storytold/photocraft	19601	MISSING-FEATURE-LAYERS-VECTOR-MASK-DRAG-TO-LAYER	12
+storytold/photocraft	19886	Color Table: Preview box place, P mnemonic and entry-edit preview	12
+storytold/photocraft	19912	BUG-PATTERN-FILL-LAYER-TILES-FROM-SELECTION-CORNER	12
 storytold/photocraft	18662	BUG-GRADIENT-CMYK-BLEND-MODES-NOT-ON-INKS	12
 storytold/photocraft	19381	Ctrl+f on the web build also opens native browser find tool	12
-mastra-ai/mastra	31918	[BUG] opencode-go model calls fail with 400 MissingSessionID (x-opencode-session not sent)	12
-Bike4Mind/bike4mind	9109	[Bug]: apps/client/e2e is not typechecked in CI and has 16 type errors on main	12
+python/cpython	163129	Interpreter crashes if creating a generator for a function whose __code__ was re-assigned	12
 aurora-silicon/linux	4021	M3 series ship readiness (single source of truth: Dj + ORCH5 agents)	12
-meshery/meshery	24708	[Server] Component namespace scope (Metadata.IsNamespaced) is ignored across K8s import, hydration, deploy/dry-run, and causes nil-map panic on metadata-less manifests	12
-meshery/meshery	24735	[UI] Broken 404 "Learn More" link on Meshery Cloud card and missing fallback icon (`default-extension.svg`) on Extensions page	12
-meshery/meshery	24740	[mesheryctl] Local provider login succeeds but subsequent commands fail with Unauthenticated User when context provider is unset	12
+aurora-silicon/linux	4105	media: apple: ave: MCTF temporal filter only on T8140; T6040 layout unqualified, none for T6050	12
+flashinfer-ai/flashinfer	10329	[Bug] H100 SXM JIT-compiles fused_moe_90_h100_prebuilt_d at runtime even with flashinfer-jit-cache installed (0.7.6 regression from #9493)	11
+langchain-ai/docs	8379	[integration]: Polign Recall	11
+Bike4Mind/bike4mind	9555	Data lakes manager: a deleted lake stays in the active list until reload	11
+Bike4Mind/bike4mind	9109	[Bug]: apps/client/e2e is not typechecked in CI and has 16 type errors on main	11
 openchamber/openchamber	8128	[Bug] HTTP server intermittently stops answering for minutes, then self-recovers — event loop sleeps while listen socket has queued connections	11
-openobserve/openobserve	17381	Alerts > Temporary alerts & external alert sources: temporary alerts silently become permanent, duplicate webhooks page twice, and 7 more	11
-storytold/wordcraft	8497	run: a page number past the end fails only after earlier outputs are written	10
-Okidoki9903/unsolved-science	4114	[New problem]: Sharp trine bound for the discrimination profile of three quantum states	10
 dsx-ai-factory/infra-controller	9813	Bump DPU distroless cc base to v3.4.1 to fix high-severity CVEs	10
-kubernetes-sigs/kueue	20174	🧹 Test when the Helm image-tag warning is absent	10
-apache/paimon	11630	[Bug] PyPaimon cannot write dotted top-level column names to Lance files during LeRobot import	9
+melgarafael/DeskcommCRM	5627	ideia: Desempenho conta os contatos novos do período e de qual anúncio vieram	10
+Okidoki9903/unsolved-science	4363	[New problem]: Polynomial kernel for unrooted agreement forests parameterized by block count alone	10
+Okidoki9903/unsolved-science	4114	[New problem]: Sharp trine bound for the discrimination profile of three quantum states	10
+Okidoki9903/unsolved-science	4154	[New problem]: Does opposite-type replacement suppress fixation below the well-mixed Moran baseline?	10
+shopware/shopware	23647	Returns Management refunds full line price and ignores promotion discount share	9
+openvinotoolkit/openvino	40623	[Bug]: ONNX QLinearConv per-output-channel scales are validated against the wrong axis	9
+storytold/wordcraft	8497	run: a page number past the end fails only after earlier outputs are written	9
+twentyhq/twenty	32173	CLI: apps installed with npm cannot build (MANIFEST_BUILD_FAILED: yarn.lock not found)	9
+matrixorigin/matrixone	33727	[Performance]: Investigate TPC-H Q19/Q20 sequence sensitivity and SF100 Q22 after reader integration	9
+appwrite/appwrite	16393	🐛 Bug Report: GitLab push webhooks stop deploying ~2 h after connecting (token refresh not saved: missing authorization skip), installation then stays broken	9
+storytold/pdfcraft	9204	pdf  convert  export images	9
+storytold/pdfcraft	9207	Copy/Paste function and UI issues PDF Craft 0.23.0-0.23.2 - Linux Mint 22.3	9
 tangency-labs/solidcore	3493	Split Body: splitting an extruded arc surface\'s body by an extruded ellipse surface fails "SMLib\'s result is not a closed solid"	9
 tangency-labs/solidcore	3506	Shell: offset construction finds a collapse that offset_collapses, asked just before with the same distance, said is not there	9
+apache/paimon	11630	[Bug] PyPaimon cannot write dotted top-level column names to Lance files during LeRobot import	9
 neomjs/neo	23140	Make Finance a live multi-window market workstation	9
-nwverse/persona-extensions	1525	space-conversations: slow TrackLaunchers/SPACE.md reads stall space switching, and quick-start form lacks explicit target space binding & drift guard	9
-Aurora-Viewer/Aurora-Viewer	5387	Render: a pipeline set still compiling for the lost device panics in wgpu once the recovery opens the new pipeline cache	9
-Aurora-Viewer/Aurora-Viewer	5407	1.0 Crashes: Viewer bugs with a known stack 2	9
-appwrite/appwrite	16393	🐛 Bug Report: GitLab push webhooks stop deploying ~2 h after connecting (token refresh not saved: missing authorization skip), installation then stays broken	9
-twentyhq/twenty	32173	CLI: apps installed with npm cannot build (MANIFEST_BUILD_FAILED: yarn.lock not found)	9
-shopware/shopware	23647	Returns Management refunds full line price and ignores promotion discount share	9
-storytold/pdfcraft	8837	Additional Border Shapes and Frame Styles for Text Blocks	9
-dotnet/runtime	138573	Incremental AOT publish ships methods with neither IL nor AOT code after the compiled set shrinks (ILStrip and Webcil up-to-date checks ignore the compiled-methods list)	8
-CherryHQ/cherry-studio	25975	[Bug]: Remote model selection skips desktop Local Agents	8
-apache/gravitino	15576	[Bug report] Bucket and sort columns of a Hive-format Glue table are stored without checking them	8
-heygen-com/hyperframes	9213	check: text_occluded hit-tests 27 points per text element, so the layout audit grows with the square of on-screen text (577 blocks: 1.2 s per sample)	8
 cslib-community/cslib-frontier	10449	Frequency-gain certificates over multi-parameter tolerance boxes: parametric MNA, monotonicity reduction and multiaffine structure	8
 monarch-initiative/dismech	19483	Lomentosporiosis: Keratitis is wired from Multiorgan seeding, asserting a haematogenous route the sources do not state	8
 monarch-initiative/dismech	19580	Curate myopathy caused by variation in POMGNT1 (MONDO:0700068)	8
-OrchestratorInc/agent-orchestrator	9546	Chat setting to always expand background updates and individual worker messages	8
 metabase/metabase	88897	Remote Sync worktrees: admin settings changed while on a worktree apply to every branch, with no warning	8
+apache/gravitino	15576	[Bug report] Bucket and sort columns of a Hive-format Glue table are stored without checking them	8
+OrchestratorInc/agent-orchestrator	9655	Mobile Workers board shows an idle standalone session as actively working with a stale timestamp	8
+OrchestratorInc/agent-orchestrator	9546	Chat setting to always expand background updates and individual worker messages	8
+heygen-com/hyperframes	9213	check: text_occluded hit-tests 27 points per text element, so the layout audit grows with the square of on-screen text (577 blocks: 1.2 s per sample)	8
+llm-d/llm-d-router	4923	coordinator: passthrough requests drop the path of gateway.address	8
